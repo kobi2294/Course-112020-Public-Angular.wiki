@@ -1,4 +1,10 @@
 ## Day 03 - Components Output, Dependency Injection and Promises
+### Projects:
+|     |     |
+| --- | --- |
+| [notepad](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2003/notepad) | Advanced Components with Inputs and Outputs |
+| [fun-with-di](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2003/fun-with-di) | Deep dive into Dependency Injection in angular |
+| [fun-with-promises](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2003/fun-with-promises) | Introduction to promises in JS |
 
 ### Components - continued
 * We saw how to feed `@Input` properties with "live" data through Binding and understood the flow of data through the `Input` properties
