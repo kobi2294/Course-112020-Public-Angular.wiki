@@ -1,3 +1,13 @@
+## Day 04 - RxJS, Http and Pipes
+### Projects:
+|     |     |
+| --- | --- |
+| [fun-with-observables](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2004/fun-with-observables) | Intro to RxJS subjects and stateful services |
+| [ex2-solution](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2004/ex2-solution) | Solution for exercise 2 |
+| [fun-with-http](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2004/fun-with-http) | Working with `HttpClientModule` to create communication with server |
+| [fun-with-pipes](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2004/fun-with-pipes) | Creating custom pipes with angular |
+
+
 ### Introduction to RxJS
 * We understood the meaning of a `Stream`
 * We defined what an `Observer<T>` is and understood that it has 3 methods
